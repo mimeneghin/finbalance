@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinBalance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="flex min-h-screen bg-gray-100 w-full">
+
+    <aside class="sidebar w-64 bg-white min-h-screen flex flex-col shadow-md">
+
+      <div class="sidebar-header flex items-center gap-2 px-6 py-7">
+        <i data-lucide="bar-chart-2" class="text-green-400 w-5 h-5"></i>
+        <span class="text-white text-xl font-bold">Fin<span class="text-green-400">Balance</span></span>
+      </div>
+
+      <nav class="flex flex-col gap-1 px-4 mt-2">
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-white bg-green-500 text-sm font-medium">
+          <i data-lucide="layout-dashboard" class="w-4 h-4"></i> Dashboard
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="repeat" class="w-4 h-4"></i> Transações
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="trending-up" class="w-4 h-4"></i> Receitas
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="trending-down" class="w-4 h-4"></i> Despesas
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="target" class="w-4 h-4"></i> Metas
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="bar-chart" class="w-4 h-4"></i> Relatórios
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="credit-card" class="w-4 h-4"></i> Cartões
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="settings" class="w-4 h-4"></i> Configurações
+        </a>
+        <a href="#" class="flex items-center gap-3 px-3 py-2 rounded-lg text-gray-400 text-sm font-medium hover:bg-gray-50 hover:text-gray-700">
+          <i data-lucide="help-circle" class="w-4 h-4"></i> Ajuda
+        </a>
+      </nav>
+
+      <div class="mx-4 mt-auto mb-4 bg-green-50 rounded-2xl p-4 border border-green-100">
+        <p class="text-2xl mb-2">💎</p>
+        <p class="font-bold text-gray-800 text-sm">Seja Premium</p>
+        <p class="text-xs text-gray-500 mt-1 mb-3">Tenha mais controle e recursos exclusivos</p>
+        <a href="#" class="text-xs font-semibold text-green-600 border border-green-400 rounded-lg px-3 py-1 hover:bg-green-100">
+          Saiba mais
+        </a>
+      </div>
+
+      <a href="#" class="flex items-center gap-3 px-7 py-4 text-gray-400 text-sm font-medium border-t border-gray-100 hover:text-red-400">
+        <i data-lucide="log-out" class="w-4 h-4"></i> Sair
+      </a>
+    </aside>
+
+    <main class="flex-1 min-w-0 overflow-x-hidden">
+
+      <div class="mobile-header sidebar-header items-center justify-between px-4 py-4">
+        <span class="text-white text-lg font-bold">Fin<span class="text-green-400">Balance</span></span>
+        <div class="w-8 h-8 rounded-full bg-green-400 text-white font-bold flex items-center justify-center text-sm">M</div>
+      </div>
+
+      <div class="p-6 md:p-8 max-w-screen-xl">
+
+        <header class="flex items-center justify-between mb-8">
+          <div>
+            <h1 class="text-2xl font-bold text-gray-900">Olá, Milena! 👋</h1>
+            <p class="text-gray-500 mt-1">Veja o resumo das suas finanças</p>
+          </div>
+          <div class="hidden md:flex items-center gap-4">
+            <button class="relative text-gray-400 hover:text-gray-600">
+              <i data-lucide="bell" class="w-5 h-5"></i>
+              <span class="absolute -top-1 -right-1 w-2 h-2 bg-green-400 rounded-full"></span>
+            </button>
+            <div class="flex items-center gap-2">
+              <div class="w-9 h-9 rounded-full bg-green-400 text-white font-bold flex items-center justify-center text-sm">M</div>
+              <span class="text-sm font-medium text-gray-700">Milena Meneghin</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-gray-400"></i>
+            </div>
+          </div>
+        </header>
+
+        <section class="saldo-banner w-full rounded-2xl p-8 mb-6 text-white">
+          <div class="flex items-center gap-2 mb-2">
+            <p class="text-base font-semibold">Saldo atual</p>
+            <i data-lucide="eye" class="w-4 h-4 opacity-80"></i>
+          </div>
+          <p class="text-5xl font-extrabold">R$ 5.320,50</p>
+        </section>
+
+        <div class="main-grid-4 grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100">
+            <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mb-3">
+              <i data-lucide="arrow-down" class="w-4 h-4 text-green-500"></i>
+            </div>
+            <p class="text-sm text-gray-500 mb-1">Receitas</p>
+            <p class="text-xl font-bold text-green-500">R$ 8.450,00</p>
+            <p class="text-xs text-gray-400 mt-1">Este mês</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100">
+            <div class="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center mb-3">
+              <i data-lucide="arrow-down" class="w-4 h-4 text-red-400"></i>
+            </div>
+            <p class="text-sm text-gray-500 mb-1">Despesas</p>
+            <p class="text-xl font-bold text-red-500">R$ 3.129,50</p>
+            <p class="text-xs text-gray-400 mt-1">Este mês</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100">
+            <div class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center mb-3">
+              <i data-lucide="dollar-sign" class="w-4 h-4 text-gray-500"></i>
+            </div>
+            <p class="text-sm text-gray-500 mb-1">Saldo do mês</p>
+            <p class="text-xl font-bold text-gray-800">R$ 5.320,50</p>
+            <p class="text-xs text-gray-400 mt-1">Este mês</p>
+          </div>
+
+          <div class="flex flex-col gap-3 justify-center col-span-2 md:col-span-1">
+            <a href="#" class="flex items-center gap-3 bg-green-100 rounded-2xl p-4 hover:bg-green-200">
+              <div class="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-lg">+</div>
+              <div>
+                <p class="text-sm font-bold text-green-700">Adicionar receita</p>
+                <p class="text-xs text-green-600">Registre uma nova receita</p>
+              </div>
+            </a>
+            <a href="#" class="flex items-center gap-3 bg-red-100 rounded-2xl p-4 hover:bg-red-200">
+              <div class="w-8 h-8 rounded-full bg-red-400 text-white flex items-center justify-center font-bold text-lg">+</div>
+              <div>
+                <p class="text-sm font-bold text-red-500">Adicionar despesa</p>
+                <p class="text-xs text-red-400">Registre uma nova despesa</p>
+              </div>
+            </a>
+          </div>
+
+        </div>
+
+        <div class="main-grid-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+
+          <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+            <div class="flex items-center justify-between mb-4">
+              <p class="font-bold text-gray-800">Resumo do mês</p>
+              <span class="text-sm border border-gray-200 rounded-lg px-3 py-1 text-gray-500">Este mês ▾</span>
+            </div>
+
+            <div class="flex items-center gap-6">
+              <div class="donut"></div>
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center gap-2">
+                  <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-700">Receitas</p>
+                    <p class="text-xs text-gray-400">R$8.400,50 (73%)</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-700">Despesas</p>
+                    <p class="text-xs text-gray-400">R$3.129,50 (27%)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 bg-green-50 rounded-xl p-3">
+              <p class="text-sm font-bold text-green-600">📈 Você está indo muito bem!</p>
+              <p class="text-xs text-green-500 mt-1">Suas receitas estão maiores que suas despesas neste mês</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+            <div class="flex items-center justify-between mb-4">
+              <p class="font-bold text-gray-800">Últimas Transações</p>
+              <a href="#" class="text-sm border border-gray-200 rounded-lg px-3 py-1 text-gray-500 hover:bg-gray-50">Ver todas</a>
+            </div>
+
+            <div class="flex flex-col gap-4">
+
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+                    <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-800">Salário</p>
+                    <p class="text-xs text-gray-400">Receita</p>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <p class="text-sm font-bold text-green-500">R$ 5.000,00</p>
+                  <p class="text-xs text-gray-400">20/04/2026</p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+                    <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-800">Freelance</p>
+                    <p class="text-xs text-gray-400">Receita</p>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <p class="text-sm font-bold text-green-500">R$ 1.250,00</p>
+                  <p class="text-xs text-gray-400">18/04/2026</p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-red-100 text-red-400 flex items-center justify-center">
+                    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-800">Supermercado</p>
+                    <p class="text-xs text-gray-400">Despesa</p>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <p class="text-sm font-bold text-red-400">– R$ 450,30</p>
+                  <p class="text-xs text-gray-400">20/04/2026</p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-red-100 text-red-400 flex items-center justify-center">
+                    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-800">Academia</p>
+                    <p class="text-xs text-gray-400">Despesa</p>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <p class="text-sm font-bold text-red-400">– R$ 120,00</p>
+                  <p class="text-xs text-gray-400">19/04/2026</p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-red-100 text-red-400 flex items-center justify-center">
+                    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <p class="text-sm font-medium text-gray-800">Transporte</p>
+                    <p class="text-xs text-gray-400">Despesa</p>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <p class="text-sm font-bold text-red-400">– R$ 15,20</p>
+                  <p class="text-xs text-gray-400">19/04/2026</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

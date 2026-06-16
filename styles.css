@@ -1,0 +1,53 @@
+
+.saldo-banner {
+  background: linear-gradient(135deg, #2ec4a5, #1aaa8c);
+}
+
+.donut {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(#4ade80 0% 73%, #f87171 73% 100%);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.donut::after {
+  content: "";
+  position: absolute;
+  inset: 22px;
+  background: white;
+  border-radius: 50%;
+}
+
+.sidebar-header {
+  background-color: #1a2e44;
+}
+
+nav a {
+  transition: background 0.15s, color 0.15s;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .mobile-header {
+    display: flex;
+  }
+
+  .main-grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .main-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 769px) {
+  .mobile-header {
+    display: none;
+  }
+}
